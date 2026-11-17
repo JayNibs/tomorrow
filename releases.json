@@ -1,0 +1,193 @@
+{
+  "launchDate": "2026-11-17",
+  "scheduleRules": [
+    "Releases 1, 2, and 3 go up first, together on launch day (Tuesday, 17 November 2026).",
+    "After that, one release every Tuesday and Thursday until all twelve are out."
+  ],
+  "scheduleNote": "Releases 1, 2, and 3 are dated launch day and remain scheduled. Publishing is off, so nothing goes out today.",
+  "publishing": "off",
+  "releases": [
+    {
+      "number": 1,
+      "slug": "prologue",
+      "title": "Prologue",
+      "contains": "Prologue, plus How to Read This Book",
+      "date": "2026-11-17",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 17 November 2026",
+      "status": "released",
+      "graphics": [],
+      "powerfulQuestions": []
+    },
+    {
+      "number": 2,
+      "slug": "the-fifteen-constants",
+      "title": "The Fifteen Constants",
+      "contains": "Chapter One",
+      "date": "2026-11-17",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 17 November 2026",
+      "status": "released",
+      "graphics": [
+        "three-tier-pyramid"
+      ],
+      "powerfulQuestions": [
+        {
+          "heading": "Powerful Questions: Tier One",
+          "questions": [
+            "If energy is the true bottleneck, who is actually deciding humanity's future right now, the AI labs or the power companies?",
+            "Is there any physical law in this tier you believe AI could eventually help us overturn, and what would that change?",
+            "If intelligence cannot centralize past a certain scale, is a single superintelligence even physically possible?"
+          ]
+        },
+        {
+          "heading": "Powerful Questions: Tier Two",
+          "questions": [
+            "If merger is evolution's favorite move, is resisting augmentation a principled choice or a losing bet?",
+            "What would a deliberately diverse AI ecosystem look like, and who would pay to build it?",
+            "Is there any evidence that humans could be the first dominant lineage to choose its own successor?"
+          ]
+        },
+        {
+          "heading": "Powerful Questions: Tier Three",
+          "questions": [
+            "Has any society ever closed the gap between a new tool and its governance before damage was done? What did it do differently?",
+            "Is peaceful compression of inequality possible this time, and what evidence would convince you?",
+            "Would you add a sixteenth constant? Which one, and what does it change about the six paths?"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "six-plausible-tomorrows",
+      "title": "Six Plausible Tomorrows",
+      "contains": "That section, its chart and flow diagram, plus How We Weighed Them",
+      "date": "2026-11-17",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 17 November 2026",
+      "status": "released",
+      "graphics": [
+        "plausibility-chart",
+        "tomorrows-flow"
+      ],
+      "powerfulQuestions": [
+        {
+          "heading": "Powerful Questions: The Weighting",
+          "questions": [
+            "Which single score in Appendix A do you disagree with most, and what happens to the chart when you change it?",
+            "Should human adaptability be a sixteenth constant? What evidence would earn it a place?",
+            "If you had to bet your own money, would you trust the analysis or your gut, and why?"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "the-merger",
+      "title": "Tomorrow One: The Merger",
+      "contains": "Chapter Two",
+      "date": "2026-11-19",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, 19 November 2026",
+      "status": "scheduled",
+      "graphics": [
+        "merger-ladder"
+      ]
+    },
+    {
+      "number": 5,
+      "slug": "stewardship",
+      "title": "Tomorrow Two: Stewardship",
+      "contains": "Chapter Three",
+      "date": "2026-11-24",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 24 November 2026",
+      "status": "scheduled",
+      "graphics": []
+    },
+    {
+      "number": 6,
+      "slug": "divergence",
+      "title": "Tomorrow Three: Divergence",
+      "contains": "Chapter Four",
+      "date": "2026-11-26",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, 26 November 2026",
+      "status": "scheduled",
+      "graphics": []
+    },
+    {
+      "number": 7,
+      "slug": "loss-of-agency",
+      "title": "Tomorrow Four: Loss of Agency",
+      "contains": "Chapter Five",
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 1 December 2026",
+      "status": "scheduled",
+      "graphics": [
+        "agency-staircase"
+      ]
+    },
+    {
+      "number": 8,
+      "slug": "collapse",
+      "title": "Tomorrow Five: Collapse",
+      "contains": "Chapter Six",
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, 3 December 2026",
+      "status": "scheduled",
+      "graphics": []
+    },
+    {
+      "number": 9,
+      "slug": "plateau",
+      "title": "Tomorrow Six: Plateau",
+      "contains": "Chapter Seven",
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 8 December 2026",
+      "status": "scheduled",
+      "graphics": []
+    },
+    {
+      "number": 10,
+      "slug": "bingo",
+      "title": "Bingo",
+      "contains": "Chapter Eight",
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, 10 December 2026",
+      "status": "scheduled",
+      "graphics": [
+        "bingo-gauges"
+      ]
+    },
+    {
+      "number": 11,
+      "slug": "hands-on-the-controls",
+      "title": "Hands on the Controls",
+      "contains": "Chapter Nine",
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, 15 December 2026",
+      "status": "scheduled",
+      "graphics": [
+        "five-levers"
+      ]
+    },
+    {
+      "number": 12,
+      "slug": "epilogue",
+      "title": "Epilogue",
+      "contains": "Epilogue, plus Appendix A",
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, 17 December 2026",
+      "status": "scheduled",
+      "graphics": []
+    }
+  ]
+}
