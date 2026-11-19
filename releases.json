@@ -90,9 +90,20 @@
       "date": "2026-11-19",
       "weekday": "Thursday",
       "formattedDate": "Thursday, 19 November 2026",
-      "status": "scheduled",
+      "status": "released",
       "graphics": [
         "merger-ladder"
+      ],
+      "powerfulQuestions": [
+        {
+          "heading": "Powerful Questions: The Merger",
+          "questions": [
+            "Can anyone truly consent to a change they cannot understand until after they have made it?",
+            "Does the energy constraint cap this path before stage four, and if so, who decides how that energy is shared?",
+            "Is there a version of the merger that deliberately preserves cognitive diversity? What would it take to build?",
+            "At what point, if any, would you choose to merge?"
+          ]
+        }
       ]
     },
     {
