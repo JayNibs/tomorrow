@@ -48,7 +48,7 @@ Facta non verba.
 
 Jay Niblick Knoxville, Tennessee
 
-### How to Read This Book
+### How to Argue With This Book
 
 This book is layered so that you can choose your own depth.
 
