@@ -44,8 +44,6 @@ The point is the question mark.
 
 I am not asking you to agree with me. I am asking you to think it through, against the same constants I used, with a sparring partner of your own, and to come out the other side with your own answer. Build the seventh path. Tear down the second one. Decide the fifteen constants are really eleven. If this book sparks a single question you cannot put down, it has done its job.
 
-Facta non verba.
-
 Jay Niblick Knoxville, Tennessee
 
 ### How to Argue With This Book
@@ -69,6 +67,8 @@ This book is layered so that you can choose your own depth.
 Every argument in this book rests on fifteen constants: patterns the universe has repeated so often that betting against them is unwise. They are my premises. The six paths that follow are what I believe those premises make plausible.
 
 I chose fifteen. You may count fourteen, or sixteen, or twenty, and you may be right. I am openly inviting that argument. It is one of the reasons this book is built the way it is. If you believe a sixteenth constant belongs here, take it to your AI, add it, and ask what it does to every path that follows. If you believe one of mine is weak, remove it and watch which paths collapse. The constants are not sacred. They are load-bearing, and the most useful thing you can do with a load-bearing wall is test it.
+
+That’s why I built this book in this way, so you could plug it into your own AI and answer your own questions. Somewhere out there at least someone is reading this very sentence (maybe it’s you) thinking, “This guy could be a fucking idiot!?” You might be right. I don’t think so, but you don’t know me, so instead of convincing you, I figured it’s easier to let you decide for yourself. Use the QR codes, load all of this into your own AI and find out for yourself!
 
 They come in three tiers, sorted by one scientific criterion: how many times we have watched them hold.
 
