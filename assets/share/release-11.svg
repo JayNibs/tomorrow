@@ -5,8 +5,8 @@
       <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M16 168 H92"/>
       <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 128 168, 142 42, 196 34 H 424 C 478 34, 498 168, 548 168"/>
       <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 146 168, 168 78, 236 72 C 330 64, 420 108, 500 152 C 522 164, 536 168, 548 168"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 130 168, 146 132, 180 124 C 206 118, 220 156, 246 168 C 272 180, 286 118, 312 124 C 338 130, 352 156, 378 168 C 404 180, 418 118, 444 124 C 486 134, 520 158, 548 168"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 130 168, 146 204, 180 212 C 206 218, 220 180, 246 168 C 272 156, 286 218, 312 212 C 338 206, 352 180, 378 168 C 404 156, 418 218, 444 212 C 486 202, 520 178, 548 168"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 126 168, 140 118, 174 116 C 204 114, 214 148, 232 168 C 250 188, 258 140, 282 136 C 304 132, 314 154, 332 168 C 350 182, 356 152, 374 150 C 390 148, 398 160, 412 168 C 426 176, 432 161, 448 160 C 476 158, 514 166, 548 168"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 126 168, 140 218, 174 220 C 204 222, 214 188, 232 168 C 250 148, 258 196, 282 200 C 304 204, 314 182, 332 168 C 350 154, 356 184, 374 186 C 390 188, 398 176, 412 168 C 426 160, 432 175, 448 176 C 476 178, 514 170, 548 168"/>
       <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 148 168, 180 248, 250 258 C 340 270, 430 220, 504 180 C 524 170, 536 168, 548 168"/>
       <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 146 168, 176 292, 246 302 C 286 308, 322 300, 358 292"/>
       <circle fill="#1e4a46" cx="358" cy="292" r="3.6"/>
