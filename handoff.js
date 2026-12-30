@@ -1,5 +1,92 @@
 const BOOK = "Tomorrow? Six Paths Humanity Could Take With AI";
 
+export const SECTION_KEYS = {
+  1: "prologue",
+  2: "constants",
+  3: "weighting",
+  4: "merger",
+  5: "stewardship",
+  6: "divergence",
+  7: "agency",
+  8: "collapse",
+  9: "plateau",
+  10: "river",
+  11: "bingo",
+  12: "controls",
+  13: "epilogue",
+};
+
+const ALIASES = {
+  prologue: 1,
+  "01": 1,
+  "1": 1,
+  constants: 2,
+  "the-fifteen-constants": 2,
+  "fifteen-constants": 2,
+  "chapter-one": 2,
+  "02": 2,
+  "2": 2,
+  weighting: 3,
+  tomorrows: 3,
+  "six-plausible-tomorrows": 3,
+  "six-tomorrows": 3,
+  "03": 3,
+  "3": 3,
+  merger: 4,
+  "the-merger": 4,
+  "tomorrow-one": 4,
+  "04": 4,
+  "4": 4,
+  stewardship: 5,
+  "tomorrow-two": 5,
+  "05": 5,
+  "5": 5,
+  divergence: 6,
+  "tomorrow-three": 6,
+  "06": 6,
+  "6": 6,
+  "loss-of-agency": 7,
+  agency: 7,
+  "tomorrow-four": 7,
+  "07": 7,
+  "7": 7,
+  collapse: 8,
+  "tomorrow-five": 8,
+  "08": 8,
+  "8": 8,
+  plateau: 9,
+  "tomorrow-six": 9,
+  "09": 9,
+  "9": 9,
+  river: 10,
+  "one-river": 10,
+  "one-river-not-six-roads": 10,
+  "10": 10,
+  bingo: 11,
+  "11": 11,
+  controls: 12,
+  "hands-on-the-controls": 12,
+  levers: 12,
+  "12": 12,
+  epilogue: 13,
+  "13": 13,
+};
+
+export function canonicalSectionKey(sectionNumber) {
+  return SECTION_KEYS[sectionNumber] || null;
+}
+
+export function resolveSectionNumber(raw) {
+  if (raw == null) {
+    return null;
+  }
+  const key = String(raw).trim().toLowerCase();
+  if (!key) {
+    return null;
+  }
+  return ALIASES[key] ?? null;
+}
+
 export function frontPrompt(authorCredit, bookUrl) {
   return `I'm reading *${BOOK}* by ${authorCredit}. Please read the book at ${bookUrl}. Then be my sparring partner. Don't summarize it unless I ask. Start by asking where I stand on the six tomorrows, then argue the book's case against my view, using its fifteen constants. Tell me where you think the book is weakest.`;
 }
@@ -10,7 +97,7 @@ export function sectionPrompt(authorCredit, title, bookUrl, questionsText) {
 
 export function questionsText(release) {
   if (!release || release.status !== "released" || !release.powerfulQuestions || release.powerfulQuestions.length === 0) {
-    return "(not included here, because this section has not been released)";
+    return "";
   }
   return release.powerfulQuestions
     .map((group) => {
@@ -20,27 +107,37 @@ export function questionsText(release) {
     .join("\n\n");
 }
 
-export function promptFor(data, authorCredit, sectionNumber) {
+export function wholeBookPrompt(data, authorCredit) {
+  return {
+    kind: "book",
+    label: "Whole book",
+    prompt: frontPrompt(authorCredit, data.bookUrl),
+  };
+}
+
+export function promptFor(data, authorCredit, rawSection) {
+  const sectionNumber = typeof rawSection === "number" ? rawSection : resolveSectionNumber(rawSection);
   if (!sectionNumber) {
-    return {
-      kind: "book",
-      label: "Whole book",
-      prompt: frontPrompt(authorCredit, data.bookUrl),
-    };
+    return wholeBookPrompt(data, authorCredit);
   }
   const release = data.releases.find((entry) => entry.number === sectionNumber);
-  if (!release) {
+  if (!release || release.status !== "released") {
+    return wholeBookPrompt(data, authorCredit);
+  }
+  const questions = questionsText(release);
+  if (!questions) {
     return {
-      kind: "missing",
-      label: "Unknown section",
-      prompt: "",
+      kind: "section",
+      label: release.title,
+      release,
+      prompt: frontPrompt(authorCredit, data.bookUrl),
     };
   }
   return {
     kind: "section",
-    label: `Section ${String(sectionNumber).padStart(2, "0")} · ${release.title}`,
+    label: release.title,
     release,
-    prompt: sectionPrompt(authorCredit, release.title, data.bookUrl, questionsText(release)),
+    prompt: sectionPrompt(authorCredit, release.title, data.bookUrl, questions),
   };
 }
 
@@ -84,9 +181,7 @@ export function initHandoff(doc, options) {
   const data = JSON.parse(doc.getElementById("handoff-data").textContent);
   const authorCredit = options.authorCredit;
   const params = new URLSearchParams(options.search || "");
-  const raw = params.get("s");
-  const sectionNumber = raw ? Number(raw) : null;
-  const built = promptFor(data, authorCredit, sectionNumber);
+  const built = promptFor(data, authorCredit, params.get("s"));
   const label = doc.getElementById("section-label");
   const promptNode = doc.getElementById("prompt-text");
   const status = doc.getElementById("handoff-status");
@@ -94,21 +189,9 @@ export function initHandoff(doc, options) {
 
   label.textContent = built.label;
   promptNode.textContent = built.prompt;
-
-  if (built.release && built.release.status !== "released") {
-    const when = built.release.formattedDate || `${built.release.weekday}, ${built.release.date}`;
-    releaseNote.textContent = `${built.release.title} is scheduled for ${when}. It has not been published, so the prompt does not include its questions.`;
-  } else if (built.kind === "missing") {
-    releaseNote.textContent = "That section number is not in the schedule.";
-  } else if (!data.publishingEnabled) {
-    releaseNote.textContent = "The public book file is not live yet. The link in the prompt is the address it will use once the public repo exists.";
-  }
+  releaseNote.textContent = "";
 
   async function openService(service) {
-    if (!built.prompt) {
-      status.textContent = "There is no prompt for that section.";
-      return;
-    }
     const accepts = service.acceptsPrompt && built.prompt.length <= URL_LIMIT;
     if (!accepts) {
       const copied = await copyText(built.prompt, promptNode);

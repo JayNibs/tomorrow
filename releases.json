@@ -1,10 +1,10 @@
 {
-  "launchDate": "2026-11-17",
+  "launchDate": "2027-01-01",
   "scheduleRules": [
-    "Releases 1, 2, and 3 go up first, together on launch day (Tuesday, 17 November 2026).",
-    "After that, one release every Tuesday and Thursday until all twelve are out."
+    "Releases 1, 2, and 3 go up first, together on launch day (Friday, January 1, 2027).",
+    "After that, one release every Tuesday and Thursday until all thirteen are out."
   ],
-  "scheduleNote": "Releases 1, 2, and 3 are dated launch day and remain scheduled. Publishing is off, so nothing goes out today.",
+  "scheduleNote": "Automatic publishing is off until the manuscript is final.",
   "publishing": "off",
   "releases": [
     {
@@ -12,9 +12,9 @@
       "slug": "prologue",
       "title": "Prologue",
       "contains": "Prologue, plus How to Read This Book",
-      "date": "2026-11-17",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 17 November 2026",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "formattedDate": "Friday, January 1, 2027",
       "status": "released",
       "graphics": [],
       "powerfulQuestions": []
@@ -24,9 +24,9 @@
       "slug": "the-fifteen-constants",
       "title": "The Fifteen Constants",
       "contains": "Chapter One",
-      "date": "2026-11-17",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 17 November 2026",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "formattedDate": "Friday, January 1, 2027",
       "status": "released",
       "graphics": [
         "three-tier-pyramid"
@@ -37,7 +37,7 @@
           "questions": [
             "If energy is the true bottleneck, who is actually deciding humanity's future right now, the AI labs or the power companies?",
             "Is there any physical law in this tier you believe AI could eventually help us overturn, and what would that change?",
-            "If intelligence cannot centralize past a certain scale, is a single superintelligence even physically possible?"
+            "At what scale, if any, would the speed limit on information keep a single superintelligence from holding together?"
           ]
         },
         {
@@ -62,14 +62,13 @@
       "number": 3,
       "slug": "six-plausible-tomorrows",
       "title": "Six Plausible Tomorrows",
-      "contains": "That section, its chart and flow diagram, plus How We Weighed Them",
-      "date": "2026-11-17",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 17 November 2026",
+      "contains": "That section, its chart, plus How We Weighed Them",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "formattedDate": "Friday, January 1, 2027",
       "status": "released",
       "graphics": [
-        "plausibility-chart",
-        "tomorrows-flow"
+        "plausibility-chart"
       ],
       "powerfulQuestions": [
         {
@@ -87,23 +86,12 @@
       "slug": "the-merger",
       "title": "Tomorrow One: The Merger",
       "contains": "Chapter Two",
-      "date": "2026-11-19",
-      "weekday": "Thursday",
-      "formattedDate": "Thursday, 19 November 2026",
-      "status": "released",
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, January 5, 2027",
+      "status": "scheduled",
       "graphics": [
         "merger-ladder"
-      ],
-      "powerfulQuestions": [
-        {
-          "heading": "Powerful Questions: The Merger",
-          "questions": [
-            "Can anyone truly consent to a change they cannot understand until after they have made it?",
-            "Does the energy constraint cap this path before stage four, and if so, who decides how that energy is shared?",
-            "Is there a version of the merger that deliberately preserves cognitive diversity? What would it take to build?",
-            "At what point, if any, would you choose to merge?"
-          ]
-        }
       ]
     },
     {
@@ -111,9 +99,9 @@
       "slug": "stewardship",
       "title": "Tomorrow Two: Stewardship",
       "contains": "Chapter Three",
-      "date": "2026-11-24",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 24 November 2026",
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, January 7, 2027",
       "status": "scheduled",
       "graphics": []
     },
@@ -122,9 +110,9 @@
       "slug": "divergence",
       "title": "Tomorrow Three: Divergence",
       "contains": "Chapter Four",
-      "date": "2026-11-26",
-      "weekday": "Thursday",
-      "formattedDate": "Thursday, 26 November 2026",
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, January 12, 2027",
       "status": "scheduled",
       "graphics": []
     },
@@ -133,9 +121,9 @@
       "slug": "loss-of-agency",
       "title": "Tomorrow Four: Loss of Agency",
       "contains": "Chapter Five",
-      "date": "2026-12-01",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 1 December 2026",
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, January 14, 2027",
       "status": "scheduled",
       "graphics": [
         "agency-staircase"
@@ -146,9 +134,9 @@
       "slug": "collapse",
       "title": "Tomorrow Five: Collapse",
       "contains": "Chapter Six",
-      "date": "2026-12-03",
-      "weekday": "Thursday",
-      "formattedDate": "Thursday, 3 December 2026",
+      "date": "2027-01-19",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, January 19, 2027",
       "status": "scheduled",
       "graphics": []
     },
@@ -157,46 +145,59 @@
       "slug": "plateau",
       "title": "Tomorrow Six: Plateau",
       "contains": "Chapter Seven",
-      "date": "2026-12-08",
-      "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 8 December 2026",
+      "date": "2027-01-21",
+      "weekday": "Thursday",
+      "formattedDate": "Thursday, January 21, 2027",
       "status": "scheduled",
       "graphics": []
     },
     {
       "number": 10,
+      "slug": "one-river-not-six-roads",
+      "title": "One River, Not Six Roads",
+      "contains": "Chapter Eight",
+      "date": "2027-01-26",
+      "weekday": "Tuesday",
+      "formattedDate": "Tuesday, January 26, 2027",
+      "status": "scheduled",
+      "graphics": [
+        "tomorrows-flow"
+      ]
+    },
+    {
+      "number": 11,
       "slug": "bingo",
       "title": "Bingo",
-      "contains": "Chapter Eight",
-      "date": "2026-12-10",
+      "contains": "Chapter Nine",
+      "date": "2027-01-28",
       "weekday": "Thursday",
-      "formattedDate": "Thursday, 10 December 2026",
+      "formattedDate": "Thursday, January 28, 2027",
       "status": "scheduled",
       "graphics": [
         "bingo-gauges"
       ]
     },
     {
-      "number": 11,
+      "number": 12,
       "slug": "hands-on-the-controls",
       "title": "Hands on the Controls",
-      "contains": "Chapter Nine",
-      "date": "2026-12-15",
+      "contains": "Chapter Ten",
+      "date": "2027-02-02",
       "weekday": "Tuesday",
-      "formattedDate": "Tuesday, 15 December 2026",
+      "formattedDate": "Tuesday, February 2, 2027",
       "status": "scheduled",
       "graphics": [
         "five-levers"
       ]
     },
     {
-      "number": 12,
+      "number": 13,
       "slug": "epilogue",
       "title": "Epilogue",
-      "contains": "Epilogue, plus Appendix A",
-      "date": "2026-12-17",
+      "contains": "Epilogue, plus Appendix A and Appendix B",
+      "date": "2027-02-04",
       "weekday": "Thursday",
-      "formattedDate": "Thursday, 17 December 2026",
+      "formattedDate": "Thursday, February 4, 2027",
       "status": "scheduled",
       "graphics": []
     }
