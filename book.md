@@ -48,10 +48,6 @@ Facta non verba.
 
 Jay Niblick Knoxville, Tennessee
 
-![QR code that hands the whole book to your AI](images/tomorrow-qr-00-front.png)
-
-*Scan to hand this book to your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/).*
-
 ### How to Read This Book
 
 This book is layered so that you can choose your own depth.
@@ -63,6 +59,10 @@ This book is layered so that you can choose your own depth.
 - **Want the proof?** Appendix A holds every score and the method behind every run, so you can rebuild the numbers yourself. Appendix B lists the main sources, chapter by chapter.
 
 - **Want to argue?** Scan the code at the end of any section. Your AI will take it from there.
+
+![QR code that hands the whole book to your AI](images/tomorrow-qr-00-front.png)
+
+*Scan to hand this book to your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/).*
 
 ## Chapter One: The Fifteen Constants
 
@@ -78,7 +78,7 @@ They come in three tiers, sorted by one scientific criterion: how many times we 
 
 - **Tier three, civilization.** Observed dozens of times across ten thousand years of human history. The smallest sample, and the most likely to be wrong.
 
-One rule governs them all. When two tiers conflict, the more fundamental one wins: physics outranks evolution, and evolution outranks civilization. A claim about regulators is tier three. A claim about energy is tier one. When they disagree, I side with energy.
+One rule governs them all. When two tiers conflict, the more fundamental tier, the base of the pyramid, wins: physics outranks evolution, and evolution outranks civilization. A claim about regulators is tier three. A claim about energy is tier one. When they disagree, I side with energy.
 
 ![three tiers of constants · by how often each has been observed](images/graphic-1-constants-pyramid.png)
 
