@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Tomorrow Two: Stewardship">
   <rect width="1200" height="630" fill="#f6f1e7"/>
-  <svg x="70" y="96" width="1060" height="288" class="motif" viewBox="0 0 720 196" aria-hidden="true" focusable="false">
-      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M16 96 H92"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 124 96, 136 34, 188 28 H 430 C 482 28, 500 96, 548 96"/>
-      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 140 96, 156 58, 220 54 C 320 48, 410 72, 490 90 C 516 94, 532 96, 548 96"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 128 96, 142 78, 176 74 C 198 70, 210 92, 232 100 C 254 108, 266 70, 288 74 C 310 78, 322 92, 344 100 C 366 108, 378 70, 400 74 C 446 82, 500 92, 548 96"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 128 96, 142 118, 176 122 C 198 126, 210 104, 232 96 C 254 88, 266 126, 288 122 C 310 118, 322 104, 344 96 C 366 88, 378 126, 400 122 C 446 114, 500 100, 548 96"/>
-      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 142 96, 168 138, 236 144 C 330 152, 420 124, 496 102 C 520 96, 534 96, 548 96"/>
-      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 138 96, 168 156, 236 160 C 278 162, 312 156, 348 150"/>
-      <circle fill="#1e4a46" cx="348" cy="150" r="3.4"/>
-      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M548 96 H704"/>
+  <svg x="70" y="88" width="1060" height="360" class="motif" viewBox="0 0 720 336" aria-hidden="true" focusable="false">
+      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M16 168 H92"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 128 168, 142 42, 196 34 H 424 C 478 34, 498 168, 548 168"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 146 168, 168 78, 236 72 C 330 64, 420 108, 500 152 C 522 164, 536 168, 548 168"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 130 168, 146 132, 180 124 C 206 118, 220 156, 246 168 C 272 180, 286 118, 312 124 C 338 130, 352 156, 378 168 C 404 180, 418 118, 444 124 C 486 134, 520 158, 548 168"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 130 168, 146 204, 180 212 C 206 218, 220 180, 246 168 C 272 156, 286 218, 312 212 C 338 206, 352 180, 378 168 C 404 156, 418 218, 444 212 C 486 202, 520 178, 548 168"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 148 168, 180 248, 250 258 C 340 270, 430 220, 504 180 C 524 170, 536 168, 548 168"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 168 C 146 168, 176 292, 246 302 C 286 308, 322 300, 358 292"/>
+      <circle fill="#1e4a46" cx="358" cy="292" r="3.6"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M548 168 H704"/>
       
       
       

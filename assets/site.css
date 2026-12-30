@@ -87,9 +87,10 @@ p { margin: 0.85rem 0; }
   margin: 0 0 1.2rem;
 }
 .hero-lines {
+  display: block;
   width: 100%;
-  min-height: 8.5rem;
-  height: auto;
+  height: 46vw;
+  min-height: 46vw;
   margin: 0.2rem 0 0;
 }
 .motif .line,
@@ -120,7 +121,7 @@ p { margin: 0.85rem 0; }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero-lines .line {
-    stroke-dasharray: 980;
+    stroke-dasharray: 1400;
     stroke-dashoffset: 980;
     animation: draw-line 1.7s ease forwards;
   }
@@ -411,7 +412,10 @@ p { margin: 0.85rem 0; }
   }
   .hero-lines .strand-label { display: block; }
   .tomorrow-glyphs { grid-template-columns: repeat(6, 1fr); }
-  .hero-lines { min-height: 11rem; }
+  .hero-lines {
+    height: auto;
+    min-height: 0;
+  }
   .buttons { flex-direction: row; flex-wrap: wrap; }
   .buttons button, .buttons a { flex: 1 1 8rem; }
 }
