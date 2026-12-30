@@ -88,44 +88,69 @@ p { margin: 0.85rem 0; }
 }
 .hero-lines {
   width: 100%;
-  min-height: 7.5rem;
+  min-height: 8.5rem;
   height: auto;
   margin: 0.2rem 0 0;
 }
+.motif .line,
 .hero-lines .line {
   fill: none;
-  stroke-width: 1.4;
   stroke-linecap: round;
+  stroke-linejoin: round;
 }
-.hero-lines .line-accent { stroke: var(--accent); }
-.hero-lines .line-gray { stroke: #b7aea1; }
-.hero-lines .line-river { stroke: var(--accent); stroke-width: 1.8; }
+.motif .strand { stroke: #b7aea1; stroke-width: 1.35; }
+.motif .strand-plateau,
+.motif .strand-agency,
+.motif .strand-merger { stroke: var(--accent); }
+.motif .cord { stroke: var(--accent); stroke-width: 5.5; }
+.motif .collapse-stop { fill: var(--accent); }
+.motif .strand-label {
+  display: none;
+  fill: var(--muted);
+  font-family: var(--sans);
+  font-size: 15px;
+  letter-spacing: 0.03em;
+}
 
 .hero-lines .line {
   stroke-dasharray: none;
   stroke-dashoffset: 0;
 }
+.hero-lines .collapse-stop { opacity: 1; }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero-lines .line {
-    stroke-dasharray: 420;
-    stroke-dashoffset: 420;
-    animation: draw-line 1.5s ease forwards;
+    stroke-dasharray: 980;
+    stroke-dashoffset: 980;
+    animation: draw-line 1.7s ease forwards;
   }
-  .hero-lines .line:nth-child(2) { animation-delay: 0.08s; }
-  .hero-lines .line:nth-child(3) { animation-delay: 0.16s; }
-  .hero-lines .line:nth-child(4) { animation-delay: 0.24s; }
-  .hero-lines .line:nth-child(5) { animation-delay: 0.32s; }
-  .hero-lines .line:nth-child(6) { animation-delay: 0.4s; }
-  .hero-lines .line-river { animation-delay: 0.55s; }
+  .hero-lines .cord:first-of-type { animation-duration: 0.45s; }
+  .hero-lines .strand { animation-delay: 0.35s; }
+  .hero-lines .strand-collapse { animation-duration: 1.05s; }
+  .hero-lines .cord:last-of-type { animation-delay: 1.7s; animation-duration: 0.55s; }
+  .hero-lines .collapse-stop {
+    opacity: 0;
+    animation: stop-in 0.2s ease 1.35s forwards;
+  }
+  .hero-lines .strand-label {
+    opacity: 0;
+    animation: stop-in 0.35s ease 1.9s forwards;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-lines .line {
+  .hero-lines .line,
+  .hero-lines .collapse-stop,
+  .hero-lines .strand-label {
     animation: none;
     stroke-dasharray: none;
     stroke-dashoffset: 0;
+    opacity: 1;
   }
+}
+
+@keyframes stop-in {
+  to { opacity: 1; }
 }
 
 @keyframes draw-line {
@@ -220,7 +245,7 @@ p { margin: 0.85rem 0; }
   margin: 2.2rem 0 0.4rem;
   color: var(--accent);
 }
-.divider .motif { margin: 0; width: 6.2rem; height: 2rem; opacity: 0.85; }
+.divider .motif { margin: 0; width: 8.4rem; height: 2.3rem; opacity: 0.85; }
 
 .qr-code {
   margin: 1.6rem 0;
@@ -381,15 +406,19 @@ p { margin: 0.85rem 0; }
 @media (min-width: 40rem) {
   .wrap { width: min(44rem, calc(100% - 3rem)); }
   .hero {
-    grid-template-columns: 1.05fr 0.95fr;
-    align-items: center;
-    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
   }
+  .hero-lines .strand-label { display: block; }
   .tomorrow-glyphs { grid-template-columns: repeat(6, 1fr); }
+  .hero-lines { min-height: 11rem; }
   .buttons { flex-direction: row; flex-wrap: wrap; }
   .buttons button, .buttons a { flex: 1 1 8rem; }
 }
 
 @media (prefers-color-scheme: dark) {
-  .hero-lines .line-gray { stroke: #6d675e; }
+  .motif .strand { stroke: #6d675e; }
+  .motif .strand-plateau,
+  .motif .strand-agency,
+  .motif .strand-merger { stroke: var(--accent); }
 }

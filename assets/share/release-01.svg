@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Prologue">
   <rect width="1200" height="630" fill="#f6f1e7"/>
-  <g fill="none" stroke-width="2">
-    <path d="M80 150 C 280 150, 390 315, 560 315" stroke="#c9c0b2"/>
-    <path d="M80 190 C 290 190, 400 315, 560 315" stroke="#1e4a46"/>
-    <path d="M80 230 C 300 230, 410 315, 560 315" stroke="#c9c0b2"/>
-    <path d="M80 400 C 300 400, 410 315, 560 315" stroke="#1e4a46"/>
-    <path d="M80 440 C 290 440, 400 315, 560 315" stroke="#c9c0b2"/>
-    <path d="M80 480 C 280 480, 390 315, 560 315" stroke="#1e4a46"/>
-    <path d="M560 315 H1120" stroke="#1e4a46"/>
-  </g>
+  <svg x="70" y="96" width="1060" height="288" class="motif" viewBox="0 0 720 196" aria-hidden="true" focusable="false">
+      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M16 96 H92"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 124 96, 136 34, 188 28 H 430 C 482 28, 500 96, 548 96"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 140 96, 156 58, 220 54 C 320 48, 410 72, 490 90 C 516 94, 532 96, 548 96"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 128 96, 142 78, 176 74 C 198 70, 210 92, 232 100 C 254 108, 266 70, 288 74 C 310 78, 322 92, 344 100 C 366 108, 378 70, 400 74 C 446 82, 500 92, 548 96"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 128 96, 142 118, 176 122 C 198 126, 210 104, 232 96 C 254 88, 266 126, 288 122 C 310 118, 322 104, 344 96 C 366 88, 378 126, 400 122 C 446 114, 500 100, 548 96"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 142 96, 168 138, 236 144 C 330 152, 420 124, 496 102 C 520 96, 534 96, 548 96"/>
+      <path fill="none" stroke="#b7aea1" stroke-width="2.2" stroke-linecap="round" d="M92 96 C 138 96, 168 156, 236 160 C 278 162, 312 156, 348 150"/>
+      <circle fill="#1e4a46" cx="348" cy="150" r="3.4"/>
+      <path fill="none" stroke="#1e4a46" stroke-width="7" stroke-linecap="round" d="M548 96 H704"/>
+      
+      
+      
+      
+      
+      
+      
+    </svg>
   <text x="80" y="78" fill="#1e4a46" font-family="Georgia, serif" font-size="28" letter-spacing="4">RELEASE 01</text>
   <text x="80" y="545" fill="#1b1916" font-family="Georgia, serif" font-size="64">Prologue</text>
   <text x="80" y="590" fill="#6a645b" font-family="Helvetica, Arial, sans-serif" font-size="28">Tomorrow? · Jay Niblick, PsyD</text>
