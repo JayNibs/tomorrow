@@ -64,7 +64,7 @@ a { color: var(--accent); }
 
 p { margin: 0.85rem 0; }
 
-.subtitle, .byline, .lede, .eyebrow, .crumb, .schedule-note, .colophon, .cover-kicker, .chapter-contains, .chapter-date, .chapter-status, .about-author, .qr-code figcaption, .graphic-caption, .buttons button, .buttons a, .text-button, #prompt-text, #handoff-status, #release-note, #section-label {
+.subtitle, .byline, .lede, .eyebrow, .crumb, .schedule-note, .colophon, .cover-kicker, .chapter-contains, .chapter-date, .chapter-status, .about-author, .companion, .qr-code figcaption, .graphic-caption, .buttons button, .buttons a, .text-button, #prompt-text, #handoff-status, #release-note, #section-label {
   font-family: var(--sans);
 }
 
@@ -394,6 +394,7 @@ p { margin: 0.85rem 0; }
 }
 #handoff-status, #release-note { color: var(--muted); font-size: 0.95rem; }
 
+.companion,
 .about-author {
   margin: 3.2rem 0 0;
   color: var(--muted);
@@ -401,6 +402,8 @@ p { margin: 0.85rem 0; }
   line-height: 1.55;
   max-width: 34rem;
 }
+.about-author { margin-top: 0.7rem; }
+.companion a { color: inherit; }
 .colophon { margin-top: 1.4rem; color: var(--muted); font-size: 0.9rem; }
 .crumb { font-size: 0.92rem; }
 
