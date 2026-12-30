@@ -48,6 +48,8 @@ Facta non verba.
 
 Jay Niblick Knoxville, Tennessee
 
+*Written September to December 2026. First published January 2027.*
+
 ### How to Argue With This Book
 
 This book is layered so that you can choose your own depth.
