@@ -144,7 +144,7 @@ export function promptFor(data, authorCredit, rawSection) {
 export function serviceUrl(service, prompt) {
   const encoded = encodeURIComponent(prompt);
   if (service === "claude") {
-    return `https://claude.ai/new?q=${encoded}`;
+    return "https://claude.ai/new";
   }
   if (service === "chatgpt") {
     return `https://chatgpt.com/?prompt=${encoded}`;
@@ -156,25 +156,57 @@ export function serviceUrl(service, prompt) {
 }
 
 export const SERVICES = [
-  { id: "claude", name: "Claude", acceptsPrompt: true },
+  { id: "claude", name: "Claude", acceptsPrompt: false, copyThenOpen: true },
   { id: "chatgpt", name: "ChatGPT", acceptsPrompt: true },
   { id: "gemini", name: "Gemini", acceptsPrompt: false },
 ];
 
 const URL_LIMIT = 1800;
 
+function selectPrompt(promptNode) {
+  const selection = window.getSelection();
+  const range = document.createRange();
+  range.selectNodeContents(promptNode);
+  selection.removeAllRanges();
+  selection.addRange(range);
+}
+
+function copyWithTextarea(text) {
+  const area = document.createElement("textarea");
+  area.value = text;
+  area.setAttribute("readonly", "");
+  area.setAttribute("aria-hidden", "true");
+  area.style.position = "fixed";
+  area.style.top = "0";
+  area.style.left = "-9999px";
+  document.body.appendChild(area);
+  area.focus();
+  area.select();
+  area.setSelectionRange(0, area.value.length);
+  let copied = false;
+  try {
+    copied = document.execCommand("copy");
+  } catch {
+    copied = false;
+  }
+  area.remove();
+  return copied;
+}
+
 async function copyText(text, promptNode) {
   try {
-    await navigator.clipboard.writeText(text);
-    return true;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
   } catch {
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(promptNode);
-    selection.removeAllRanges();
-    selection.addRange(range);
-    return false;
+    // Fall through to the textarea copy path.
   }
+  if (copyWithTextarea(text)) {
+    return true;
+  }
+  selectPrompt(promptNode);
+  return false;
 }
 
 export function initHandoff(doc, options) {
@@ -192,6 +224,14 @@ export function initHandoff(doc, options) {
   releaseNote.textContent = "";
 
   async function openService(service) {
+    if (service.copyThenOpen) {
+      window.open(serviceUrl(service.id, built.prompt), "_blank", "noopener");
+      const copied = await copyText(built.prompt, promptNode);
+      status.textContent = copied
+        ? "Prompt copied. Paste it into Claude and send."
+        : "Copy the selected prompt, paste it into Claude, and send.";
+      return;
+    }
     const accepts = service.acceptsPrompt && built.prompt.length <= URL_LIMIT;
     if (!accepts) {
       const copied = await copyText(built.prompt, promptNode);

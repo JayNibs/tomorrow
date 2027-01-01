@@ -393,6 +393,8 @@ p { margin: 0.85rem 0; }
   border: 1px solid var(--line);
   padding: 1rem;
   box-shadow: var(--shadow);
+  user-select: text;
+  -webkit-user-select: text;
 }
 #handoff-status, #release-note { color: var(--muted); font-size: 0.95rem; }
 
