@@ -4,8 +4,8 @@
     "Releases 1, 2, and 3 go up first, together on launch day (Friday, January 1, 2027).",
     "After that, one release every Tuesday and Thursday until all thirteen are out."
   ],
-  "scheduleNote": "Automatic publishing is off until the manuscript is final.",
-  "publishing": "off",
+  "scheduleNote": "Automatic publishing is on.",
+  "publishing": "on",
   "releases": [
     {
       "number": 1,
