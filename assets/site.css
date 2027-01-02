@@ -395,6 +395,8 @@ p { margin: 0.85rem 0; }
   box-shadow: var(--shadow);
   user-select: text;
   -webkit-user-select: text;
+  max-height: 16rem;
+  overflow: auto;
 }
 #handoff-status, #release-note { color: var(--muted); font-size: 0.95rem; }
 

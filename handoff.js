@@ -87,12 +87,50 @@ export function resolveSectionNumber(raw) {
   return ALIASES[key] ?? null;
 }
 
-export function frontPrompt(authorCredit, bookUrl) {
-  return `I'm reading *${BOOK}* by ${authorCredit}. Please read the book at ${bookUrl}. Then be my sparring partner. Don't summarize it unless I ask. Start by asking where I stand on the six tomorrows, then argue the book's case against my view, using its fifteen constants. Tell me where you think the book is weakest.`;
+function citationBlock(bookUrl) {
+  return `Citation: ${bookUrl}`;
 }
 
-export function sectionPrompt(authorCredit, title, bookUrl, questionsText) {
-  return `I just finished "${title}" in *${BOOK}* by ${authorCredit}. Please read the book at ${bookUrl}, focusing on that section. It ends with these Powerful Questions: ${questionsText}. Ask me whether I want to start with one of them or go somewhere else, then follow my lead. Push back on me, and on the book, wherever the evidence is thin.`;
+function textBlock(text) {
+  return `-----\n${String(text || "").trimEnd()}\n-----`;
+}
+
+export function frontPrompt(authorCredit, data) {
+  const bookUrl = typeof data === "string" ? data : data.bookUrl;
+  const note = typeof data === "string" ? "" : data.progressNote || "";
+  const bookText = typeof data === "string" ? "" : data.bookText || "";
+  const parts = [
+    `I'm reading *${BOOK}* by ${authorCredit}. The released text is included in full below. Use that text; the link is a citation only. Then be my sparring partner. Don't summarize it unless I ask. Start by asking where I stand on the six tomorrows, then argue the book's case against my view, using its fifteen constants. Tell me where you think the book is weakest.`,
+  ];
+  if (note) {
+    parts.push(note);
+  }
+  parts.push(citationBlock(bookUrl));
+  if (bookText) {
+    parts.push(textBlock(bookText));
+  }
+  return parts.join("\n\n");
+}
+
+export function sectionPrompt(authorCredit, title, data, questions, chapterText) {
+  const bookUrl = typeof data === "string" ? data : data.bookUrl;
+  const note = typeof data === "string" ? "" : data.progressNote || "";
+  let lead = `I just finished "${title}" in *${BOOK}* by ${authorCredit}. The full text of that section is included below. Use that text; the link is a citation only.`;
+  if (questions) {
+    lead += ` It ends with these Powerful Questions: ${questions}. Ask me whether I want to start with one of them or go somewhere else, then follow my lead. Push back on me, and on the book, wherever the evidence is thin.`;
+  } else {
+    lead += " Ask me what I want to argue about, then follow my lead. Push back on me, and on the book, wherever the evidence is thin.";
+  }
+  const parts = [lead];
+  if (note) {
+    parts.push(note);
+  }
+  parts.push("The rest of the released book is on the site; this message includes this section only.");
+  parts.push(citationBlock(bookUrl));
+  if (chapterText) {
+    parts.push(textBlock(chapterText));
+  }
+  return parts.join("\n\n");
 }
 
 export function questionsText(release) {
@@ -111,7 +149,7 @@ export function wholeBookPrompt(data, authorCredit) {
   return {
     kind: "book",
     label: "Whole book",
-    prompt: frontPrompt(authorCredit, data.bookUrl),
+    prompt: frontPrompt(authorCredit, data),
   };
 }
 
@@ -124,30 +162,20 @@ export function promptFor(data, authorCredit, rawSection) {
   if (!release || release.status !== "released") {
     return wholeBookPrompt(data, authorCredit);
   }
-  const questions = questionsText(release);
-  if (!questions) {
-    return {
-      kind: "section",
-      label: release.title,
-      release,
-      prompt: frontPrompt(authorCredit, data.bookUrl),
-    };
-  }
   return {
     kind: "section",
     label: release.title,
     release,
-    prompt: sectionPrompt(authorCredit, release.title, data.bookUrl, questions),
+    prompt: sectionPrompt(authorCredit, release.title, data, questionsText(release), release.text || ""),
   };
 }
 
-export function serviceUrl(service, prompt) {
-  const encoded = encodeURIComponent(prompt);
+export function serviceUrl(service) {
   if (service === "claude") {
     return "https://claude.ai/new";
   }
   if (service === "chatgpt") {
-    return `https://chatgpt.com/?prompt=${encoded}`;
+    return "https://chatgpt.com/";
   }
   if (service === "gemini") {
     return "https://gemini.google.com/app";
@@ -156,12 +184,10 @@ export function serviceUrl(service, prompt) {
 }
 
 export const SERVICES = [
-  { id: "claude", name: "Claude", acceptsPrompt: false, copyThenOpen: true },
-  { id: "chatgpt", name: "ChatGPT", acceptsPrompt: true },
-  { id: "gemini", name: "Gemini", acceptsPrompt: false },
+  { id: "claude", name: "Claude", copyThenOpen: true },
+  { id: "chatgpt", name: "ChatGPT", copyThenOpen: true },
+  { id: "gemini", name: "Gemini", copyThenOpen: true },
 ];
-
-const URL_LIMIT = 1800;
 
 function selectPrompt(promptNode) {
   const selection = window.getSelection();
@@ -221,28 +247,14 @@ export function initHandoff(doc, options) {
 
   label.textContent = built.label;
   promptNode.textContent = built.prompt;
-  releaseNote.textContent = "";
+  releaseNote.textContent = data.progressNote || "";
 
   async function openService(service) {
-    if (service.copyThenOpen) {
-      window.open(serviceUrl(service.id, built.prompt), "_blank", "noopener");
-      const copied = await copyText(built.prompt, promptNode);
-      status.textContent = copied
-        ? "Prompt copied. Paste it into Claude and send."
-        : "Copy the selected prompt, paste it into Claude, and send.";
-      return;
-    }
-    const accepts = service.acceptsPrompt && built.prompt.length <= URL_LIMIT;
-    if (!accepts) {
-      const copied = await copyText(built.prompt, promptNode);
-      status.textContent = copied
-        ? `${service.name} does not take a prompt in the link. The prompt is copied. Paste it after the window opens.`
-        : `${service.name} does not take a prompt in the link. The prompt above is selected. Copy it, then paste it after the window opens.`;
-      window.open(serviceUrl(service.id, built.prompt), "_blank", "noopener");
-      return;
-    }
-    status.textContent = `Opening ${service.name} with the prompt filled in.`;
-    window.open(serviceUrl(service.id, built.prompt), "_blank", "noopener");
+    window.open(serviceUrl(service.id), "_blank", "noopener");
+    const copied = await copyText(built.prompt, promptNode);
+    status.textContent = copied
+      ? "Copied. Paste into the chat"
+      : "Copy the selected prompt, then paste into the chat.";
   }
 
   for (const service of SERVICES) {
@@ -254,8 +266,16 @@ export function initHandoff(doc, options) {
 
   doc.getElementById("copy-prompt").addEventListener("click", async () => {
     const copied = await copyText(built.prompt, promptNode);
-    status.textContent = copied ? "Prompt copied." : "Copy the selected prompt.";
+    status.textContent = copied ? "Copied. Paste into the chat" : "Copy the selected prompt.";
   });
+
+  const copyFull = doc.getElementById("copy-full-text");
+  if (copyFull) {
+    copyFull.addEventListener("click", async () => {
+      const copied = await copyText(data.bookText || "", promptNode);
+      status.textContent = copied ? "Copied. Paste into the chat" : "Copy the selected text.";
+    });
+  }
 }
 
 if (typeof document !== "undefined") {
