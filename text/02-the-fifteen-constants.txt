@@ -1,0 +1,224 @@
+## Chapter One: The Fifteen Constants
+
+Every argument in this book rests on fifteen constants: patterns the universe has repeated so often that betting against them is unwise. They are my premises. The six paths that follow are what I believe those premises make plausible.
+
+I chose fifteen. You may count fourteen, or sixteen, or twenty, and you may be right. I am openly inviting that argument. It is one of the reasons this book is built the way it is. If you believe a sixteenth constant belongs here, take it to your AI, add it, and ask what it does to every path that follows. If you believe one of mine is weak, remove it and watch which paths collapse. The constants are not sacred. They are load-bearing, and the most useful thing you can do with a load-bearing wall is test it.
+
+That’s why I built this book in this way, so you could plug it into your own AI and answer your own questions. Somewhere out there at least someone is reading this very sentence (maybe it’s you) thinking, “This guy could be a fucking idiot!?” You might be right. I don’t think so, but you don’t know me, so instead of convincing you, I figured it’s easier to let you decide for yourself. Use the QR codes, load all of this into your own AI and find out for yourself!
+
+They come in three tiers, sorted by one scientific criterion: how many times we have watched them hold.
+
+- **Tier one, physics.** Observed everywhere, always, across 13.8 billion years. Never overturned, though held provisionally, as all science must be.
+
+- **Tier two, evolution.** Observed thousands of times across roughly four billion years of life. Rarely overturned, often refined.
+
+- **Tier three, civilization.** Observed dozens of times across ten thousand years of human history. The smallest sample, and the most likely to be wrong.
+
+One rule governs them all. When two tiers conflict, the more fundamental tier, the base of the pyramid, wins: physics outranks evolution, and evolution outranks civilization. A claim about regulators is tier three. A claim about energy is tier one. When they disagree, I side with energy.
+
+![three tiers of constants · by how often each has been observed](images/graphic-1-constants-pyramid.png)
+
+Each constant below gets the same treatment: the rule, the evidence, what it says about artificial intelligence, and how confident we should be.
+
+### Tier One: Physics
+
+#### 1. Entropy increases
+
+**The rule.** Every ordered system decays unless energy flows through it to hold it together.
+
+**The evidence.** Stars burn out. Cells die without food. Buildings fall without maintenance. The second law of thermodynamics has never been observed to fail in an isolated system.
+
+**What it says about AI.** Intelligence is order. Machine intelligence is a great deal of order, and it does not maintain itself. Every path in this book depends on a continuous, enormous flow of energy, and any path that interrupts that flow ends.
+
+**Confidence.** The highest we have.
+
+#### 2. Energy is conserved
+
+**The rule.** Energy is never created or destroyed, only moved and transformed. Every gain is paid for somewhere.
+
+**The evidence.** No experiment in history has produced energy from nothing. Every perpetual motion machine ever proposed has failed.
+
+**What it says about AI.** Abundance is never free. A world of cheap intelligence is a world of very expensive power. Whoever controls energy will shape which path we take, which makes energy a political question, not just an engineering one.
+
+**Confidence.** The highest we have, with the honest caveat that this is exactly the kind of law humans once thought settled and later refined.
+
+#### 3. Information has a speed limit
+
+**The rule.** Nothing, including information, travels faster than light. Coordination across distance always carries lag.
+
+**The evidence.** Every measurement since 1905 has confirmed it. The lag is why signals to Mars take minutes and why no empire has ever been governed instantly.
+
+**What it says about AI.** Centralized intelligence has a physical ceiling, but on a single planet we are nowhere near it. The limit begins to matter when minds are spread across space, or when a system grows so large that its own parts must wait for one another. I keep this constant because it is true, not because it decides anything in the near term.
+
+**Confidence.** Very high.
+
+#### 4. Nothing grows forever
+
+**The rule.** Growth meets constraints. Exponential curves eventually bend into plateaus, or the thing growing changes form.
+
+**The evidence.** Bacterial colonies fill their dish. Populations hit carrying capacity. Moore's law slowed, and computing shifted to new architectures to keep improving.
+
+**What it says about AI.** The current exponential will not run unchanged forever. Either it plateaus, which is our sixth path, or it changes form into something we do not yet have a name for. Both outcomes are consistent with the evidence. Unlimited smooth growth is not.
+
+**Confidence.** High as a pattern; low on exactly when the bend comes.
+
+### Powerful Questions: Tier One
+
+1. If energy is the true bottleneck, who is actually deciding humanity's future right now, the AI labs or the power companies?
+
+2. Is there any physical law in this tier you believe AI could eventually help us overturn, and what would that change?
+
+3. At what scale, if any, would the speed limit on information keep a single superintelligence from holding together?
+
+![QR code for The Fifteen Constants](images/tomorrow-qr-01-constants.png)
+
+*Scan to continue this conversation with your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/?s=constants).*
+
+### Tier Two: Evolution
+
+#### 5. Selection favors efficient capture of energy and information
+
+**The rule.** Whatever captures and uses energy and information most efficiently tends to outcompete whatever does not.
+
+**The evidence.** Photosynthesis, which captured sunlight, overtook earlier chemical metabolisms. Eyes evolved independently dozens of times because information about the world pays. Brains are expensive, and they spread anyway.
+
+**What it says about AI.** Machine intelligence may be the fastest information-capture system ever built, although the human brain still does more with far less energy. Selection pressure, economic and otherwise, will push its adoption whether or not we feel ready.
+
+**Confidence.** Very high.
+
+#### 6. Complexity ratchets upward, in jumps
+
+**The rule.** Over long timescales, complexity increases. It does so in sudden leaps separated by long stability, not in a smooth curve.
+
+**The evidence.** Single cells for roughly two billion years, then complex cells. Mostly simple life for more than a billion more, then the Cambrian explosion. A few hundred thousand years of humans, then agriculture, then industry, each arriving faster than the last.
+
+**What it says about AI.** We are likely inside one of those jumps. That is the thirty-two degrees argument from my last book: the change is not gradual, it is a phase transition.
+
+**Confidence.** High on the direction, moderate on whether today is the jump or the run-up to it.
+
+#### 7. Major transitions happen through merger
+
+**The rule.** Life's biggest leaps came from separate units joining into a new whole, not from one replacing another.
+
+**The evidence.** Mitochondria were once free-living bacteria absorbed by another cell. Multicellular life is cells surrendering independence. Societies are individuals bound by language and cooperation.
+
+**What it says about AI.** The default evolutionary answer to a powerful new kind of intelligence is integration. This is the strongest single argument for the merger path.
+
+**Confidence.** High. The best-known list, by the biologists John Maynard Smith and Eörs Szathmáry, names eight major transitions. In most of them, units that could once reproduce alone became parts of something larger.
+
+#### 8. Incumbents pay for transitions
+
+**The rule.** Whatever dominated before a major transition usually suffers most during it.
+
+**The evidence.** The rise of oxygen poisoned most life that existed at the time. Agriculture made early farmers shorter and sicker than the foragers before them for thousands of years. The handloom weavers of the 1830s paid for the factory.
+
+**What it says about AI.** Humans are the incumbents. The trend says we get through transitions, not that we get through them comfortably.
+
+**Confidence.** High.
+
+#### 9. Diversity is insurance; monocultures collapse
+
+**The rule.** Varied systems survive shocks. Uniform systems fail all at once.
+
+**The evidence.** The Irish potato famine killed about a million people who depended on a crop with very little genetic variety. Banana crops have been wiped out by single diseases. Ecosystems with more species recover faster.
+
+**What it says about AI.** If humanity routes its thinking through a few similar systems, we build a cognitive monoculture. This is the central warning for the merger and loss-of-agency paths.
+
+**Confidence.** High.
+
+#### 10. No lineage stays dominant forever
+
+**The rule.** Every dominant form of life eventually gives way.
+
+**The evidence.** Trilobites ruled the seas for nearly 300 million years and are gone. Dinosaurs dominated for roughly 165 million. Over 99% of species that ever lived are extinct.
+
+**What it says about AI.** Humans are not exempt. The question is not whether our dominance ends, but whether what follows carries us within it, as mammals carry the code of their ancestors, or simply replaces us.
+
+**Confidence.** Very high on the pattern, unknowable on the timing.
+
+### Powerful Questions: Tier Two
+
+1. If merger is evolution's favorite move, is resisting augmentation a principled choice or a losing bet?
+
+2. What would a deliberately diverse AI ecosystem look like, and who would pay to build it?
+
+3. Is there any evidence that humans could be the first dominant lineage to choose its own successor?
+
+![QR code for The Fifteen Constants](images/tomorrow-qr-01-constants.png)
+
+*Scan to continue this conversation with your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/?s=constants).*
+
+### Tier Three: Civilization
+
+This tier carries the smallest sample. I hold it the most loosely, and I invite you to attack it first.
+
+#### 11. Tools outrun the institutions meant to govern them
+
+**The rule.** New technology spreads faster than the laws, norms, and organizations that manage it.
+
+**The evidence.** The printing press fueled more than a century of religious war before Europe found a new settlement. Factories ran for decades before child labor laws caught up. Social media reshaped politics years before anyone regulated it.
+
+**What it says about AI.** Expect a long gap between capability and governance. Most of the danger in every path lives inside that gap.
+
+**Confidence.** High within its small sample.
+
+#### 12. Technology reaches the powerful first
+
+**The rule.** New capabilities arrive first for those with wealth and power, then diffuse outward, sometimes slowly.
+
+**The evidence.** Literacy, electricity, medicine, and the internet all followed this pattern. Diffusion eventually happened, but over generations, not months.
+
+**What it says about AI.** Early advantages compound. If augmentation is expensive, those who get it first may pull away before diffusion catches up. That is the engine of the divergence path.
+
+**Confidence.** High on the pattern, uncertain on the speed of diffusion this time.
+
+#### 13. Inequality spikes during transitions, then compresses
+
+**The rule.** Major transitions concentrate wealth and power before it spreads again, and the compression has usually come through upheaval.
+
+**The evidence.** Historian Walter Scheidel argues that across recorded history, sharp drops in inequality have mostly followed war, revolution, state collapse, or plague. The industrial era's gains were broadly shared only after decades of labor conflict.
+
+**What it says about AI.** Stewardship assumes we can compress inequality peacefully this time. The historical record says that would be very close to a first.
+
+**Confidence.** Moderate. The pattern is strong, but the sample is small and the mechanism is debated.
+
+#### 14. Who counts as a person keeps expanding, against resistance
+
+**The rule.** The circle of beings granted moral and legal standing has widened over time, and each expansion was fiercely resisted before it was accepted.
+
+**The evidence.** Abolition, women's suffrage, civil rights, and the rights of children each followed this arc. Debate over animal standing is underway now.
+
+**What it says about AI.** Two questions are coming. Are augmented humans still fully human? And could a machine mind ever count as a someone? Both will be fought before they are settled.
+
+**Confidence.** Among the weakest of the fifteen. The sample is small and the direction is not guaranteed. I keep it because the question it raises is unavoidable.
+
+#### 15. Prediction horizons shrink as change accelerates
+
+**The rule.** The faster a system changes, the shorter the distance anyone inside it can reliably see ahead.
+
+**The evidence.** A medieval farmer could predict his grandchildren's lives with confidence. A worker in 1950 could plan a forty-year career. Today, professional forecasters struggle to see five years out in technology. The intervals between transformative breakthroughs have compressed from hundreds of thousands of years to a few years, and the planning horizon has compressed with them.
+
+**What it says about AI.** Every timeline in this book will age quickly, mine included. The faster AI improves, the less any of us, human or machine, can see past the next bend. That is why this book offers fast, median, and slow projections rather than a single date.
+
+**Confidence.** Low as a law. It may describe our moment rather than a permanent pattern. I include it because it governs how much weight every other prediction in this book can bear.
+
+### Powerful Questions: Tier Three
+
+1. Has any society ever closed the gap between a new tool and its governance before damage was done? What did it do differently?
+
+2. Is peaceful compression of inequality possible this time, and what evidence would convince you?
+
+3. Would you add a sixteenth constant? Which one, and what does it change about the six paths?
+
+![QR code for The Fifteen Constants](images/tomorrow-qr-01-constants.png)
+
+*Scan to continue this conversation with your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/?s=constants).*
+
+### What We Just Established
+
+Fifteen constants, in three tiers. Physics tells us nothing ordered lasts without energy, nothing is free, nothing coordinates instantly, and nothing grows forever. Evolution tells us efficiency wins, complexity arrives in jumps, the biggest jumps are mergers, incumbents pay, uniformity breaks, and no ruler rules forever. Civilization tells us our tools outrun our rules, power gets the future first, inequality spikes before it settles, the circle of personhood widens only under pressure, and the faster things change, the less any of us can see.
+
+None of these was invented for this book. Each has been observed many times before artificial intelligence existed. That is the point. In the chapters ahead, every path is tested against these fifteen, and every path has to survive them to stay on the map.
+
+Constants alone do not tell us where we are going. They tell us which destinations are possible, and which ones we would have to fight the universe to reach. The next step is to combine them and see what they produce.
+

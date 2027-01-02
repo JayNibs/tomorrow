@@ -1,0 +1,64 @@
+# Tomorrow?
+
+## Six Paths Humanity *Could* Take With AI
+
+### Prologue
+
+I should tell you up front what this book is, and what it is not.
+
+It is not a prediction. I am a behavioral scientist, and scientists who predict the future tend to end up as cautionary tales. What I can do, and what I have spent my career doing, is look at evidence, find the patterns that repeat, and say where those patterns point. That is all this book attempts. It asks one question: now that we have built a technology that may dissolve the last great scarcity, the scarcity of knowledge itself, where can a species shaped entirely by scarcity go next?
+
+In 2026 I wrote a book called *Thirty-Two Degrees*. It argued that we are standing at a phase transition, the point where water stops being water and becomes ice, and that the economy, the professions, and the identities built on scarce knowledge are about to change state. It ended on a question it did not answer. This book is my attempt to answer it, or at least to lay out the possible answers honestly enough that you can finish the job yourself.
+
+### Why an organizational psychologist
+
+You might reasonably ask why I am the one writing this. An economist should write this book. So should a computer scientist, a sociologist, a philosopher. I hope they do. But an organization is nothing more than a large group of individuals, and I have spent nearly thirty years studying how new technologies change the way those individuals think, work, and relate to one another. Artificial intelligence is a technology that changes humans. That puts it squarely inside what I study.
+
+I have also been working with this technology for longer than most. I have worked with AI since 2014, wrote my dissertation on its application to psychometrics, hold a patent on its use in recruiting, teach it to entrepreneurs at the university, and have built and sold products that run on it. I am not an outsider looking in. I am a scientist who has spent a decade watching this technology collide with the humans I study. I am currently researching how heterogeneous personality clusters shape emerging cultures in AI swarms, and how fluent AI can become at being human. The person asking the questions in this book is also running experiments on them.
+
+### How this book was made
+
+My brain moves faster than my mouth. For most of my life that was a liability. Somewhere along the way I learned to treat it as a refining process: the thoughts race, the speech lags, and in the gap between them the extra words fall away. I do my best thinking out loud, against someone who pushes back.
+
+For the last few years, that someone has increasingly been an artificial intelligence. Not as an oracle, and not as a ghostwriter, but as a sparring partner. An interlocutor that has read more than I ever will, that does not get tired, and that will tell me when my argument has a hole in it. This book was built that way. Every path in it was argued, challenged, and rebuilt in conversation before a single page was written.
+
+And it is meant to be read that way too.
+
+### A book that talks back
+
+The book you are holding is incomplete on purpose. It gives you the thirty-thousand-foot view: the constants the universe has shown us again and again, and the six paths those constants make plausible. It gives you enough to argue with. It does not give you the last word, because I do not have it.
+
+At the end of this prologue you will find a single QR code. Scan it, and it will hand this entire book to the AI of your choice, along with its scores and its main sources. From that moment, you are no longer reading alone.
+
+Throughout the book, at the end of each major idea, you will find a short section called **Powerful Questions**. Two, three, sometimes four questions that the preceding pages raised but did not settle. You can answer them in your own head on a park bench. Or you can scan the small code beside them, and your AI will pick up exactly where the page left off, with those questions in hand, ready to go wherever you want to take them.
+
+I have spent too many years reading books and wishing I could ask the author one more question. Did he think of this? Did she consider that? What if I disagree? The author could never hear me. Now something that has read the book can.
+
+### What I am asking of you
+
+The six paths in this book are the ones the evidence currently supports. By the time you read this, the technology will have moved. The number may be wrong. One of the paths may have closed, or a new one opened that I did not see. That is fine. The subtitle of this book may be out of date before the ink is dry, and I am at peace with that, because the subtitle was never the point.
+
+One more thing I will not do, and I want to say it early so you are not waiting for it. I will not tell you how to steer toward one tomorrow and away from another. The past in this book is fact. The constants happened, and they are documented, whatever we make of them. The future is a system of so many interacting variables that no model, human or machine, has ever predicted it at this scale, and I am not going to pretend to. What I can offer, near the end, is a record of the times humanity has pushed against these same constants before, and who holds the levers now. That is evidence. A plan would be fiction.
+
+The point is the question mark.
+
+I am not asking you to agree with me. I am asking you to think it through, against the same constants I used, with a sparring partner of your own, and to come out the other side with your own answer. Build the seventh path. Tear down the second one. Decide the fifteen constants are really eleven. If this book sparks a single question you cannot put down, it has done its job.
+
+Jay Niblick Knoxville, Tennessee
+
+### How to Argue With This Book
+
+This book is layered so that you can choose your own depth.
+
+- **Short on time?** Read "Six Plausible Tomorrows" and the "What We Just Established" summary at the end of each chapter. That is the whole argument in about ten pages.
+
+- **Want the full story?** Read straight through. The chapters are written for a curious reader, not a specialist.
+
+- **Want the proof?** Appendix A holds every score and the method behind every run, so you can rebuild the numbers yourself. Appendix B lists the main sources, chapter by chapter.
+
+- **Want to argue?** Scan the code at the end of any section. Your AI will take it from there.
+
+![QR code that hands the whole book to your AI](images/tomorrow-qr-00-front.png)
+
+*Scan to hand this book to your AI, or [open it here](https://jaynibs.github.io/tomorrow/ai/).*
+

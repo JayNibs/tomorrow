@@ -1,3 +1,5 @@
+Released so far: chapters 1-3 of 13. Next: 04 Tomorrow One: The Merger, on Tuesday, January 5, 2027. New chapters come out on Tuesdays and Thursdays at 8 AM ET.
+
 # Tomorrow?
 
 ## Six Paths Humanity *Could* Take With AI
@@ -380,3 +382,5 @@ The chart began as a guess, was tested by scoring every tomorrow against every c
 
 We begin with the tomorrow that evolution's favorite mechanism points to, even though, as the weighting shows, it is not the one the constants favor most. If the biggest leaps in the history of life came from separate things becoming one, then the most natural question to ask about humans and the minds we have built is the oldest one in biology: what happens when they merge?
 
+
+Released so far: chapters 1-3 of 13. Next: 04 Tomorrow One: The Merger, on Tuesday, January 5, 2027. New chapters come out on Tuesdays and Thursdays at 8 AM ET.
