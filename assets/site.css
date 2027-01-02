@@ -427,12 +427,32 @@ p { margin: 0.85rem 0; }
   margin: 0.6rem 0 0;
   font-size: 0.92rem;
 }
+.debate-cta {
+  display: flex;
+  justify-content: center;
+  margin: 3.4rem 0 3rem;
+}
+.join-debate {
+  display: inline-block;
+  min-width: min(18rem, 100%);
+  min-height: 3.2rem;
+  padding: 0.95rem 1.6rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--paper);
+  font: 1.05rem/1.3 var(--sans);
+  text-align: center;
+  text-decoration: none;
+}
+@media (prefers-color-scheme: dark) {
+  .join-debate { color: #12211f; }
+}
 .chapter-nav {
   display: flex;
   flex-direction: column;
   align-items: stretch;
   gap: 0.7rem;
-  margin: 2.2rem 0 0;
+  margin: 0.4rem 0 0;
 }
 .chapter-next {
   display: block;
